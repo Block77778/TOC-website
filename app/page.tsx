@@ -80,7 +80,7 @@ export default function HomePage() {
 
             <div className="flex items-center space-x-4">
               <a
-                href="https://pancakeswap.finance/swap?outputCurrency=0xa00431b12Aa9a99a1445F2547c8d3aB40Ed81330"
+                href="https://pancakeswap.finance/swap?outputCurrency=0xc242EcDcdcf09b7F0f01d360b915c4061f0E3453"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -580,10 +580,10 @@ export default function HomePage() {
               <p className="text-sm text-slate-300 mb-2">BSC Contract Address:</p>
               <div className="flex items-center justify-center gap-4">
                 <p className="text-lg font-mono font-bold break-all text-white">
-                  0xa00431b12Aa9a99a1445F2547c8d3aB40Ed81330
+                  0xc242EcDcdcf09b7F0f01d360b915c4061f0E3453
                 </p>
                 <Button
-                  onClick={() => copyToClipboard("0xa00431b12Aa9a99a1445F2547c8d3aB40Ed81330")}
+                  onClick={() => copyToClipboard("0xc242EcDcdcf09b7F0f01d360b915c4061f0E3453")}
                   className="bg-amber-600 hover:bg-amber-500 text-white p-2 rounded-lg transition-colors duration-300"
                   size="sm"
                 >
@@ -878,7 +878,7 @@ export default function HomePage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <a
-              href="https://pancakeswap.finance/swap?outputCurrency=0xa00431b12Aa9a99a1445F2547c8d3aB40Ed81330"
+              href="https://pancakeswap.finance/swap?outputCurrency=0xc242EcDcdcf09b7F0f01d360b915c4061f0E3453"
               target="_blank"
               rel="noopener noreferrer"
             >
